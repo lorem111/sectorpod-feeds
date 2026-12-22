@@ -1,0 +1,293 @@
+{
+  "feed": "https://sectorpod.com/rss.xml",
+  "episodes": [
+    {
+      "slug": "2026-12-22-enterprise-saas-quiet-enterprise-saas-tape-as",
+      "date": "2026-12-22",
+      "sector": null,
+      "title": "Quiet Enterprise SaaS Tape as Banks and Collective Acquisition Log SEC Filings",
+      "url": "https://sectorpod.com/episode/2026-12-22-enterprise-saas-quiet-enterprise-saas-tape-as",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-22-enterprise-saas-quiet-enterprise-saas-tape-as.mp3"
+    },
+    {
+      "slug": "2026-12-22-defense-space-senate-confirms-defense-nominees-as",
+      "date": "2026-12-22",
+      "sector": null,
+      "title": "Senate Confirms Defense Nominees as Frigate Bids and Sparkwing Advance",
+      "url": "https://sectorpod.com/episode/2026-12-22-defense-space-senate-confirms-defense-nominees-as",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-22-defense-space-senate-confirms-defense-nominees-as.mp3"
+    },
+    {
+      "slug": "2026-12-22-energy-grid-texas-approves-amazon-vistra-nuclear",
+      "date": "2026-12-22",
+      "sector": null,
+      "title": "Texas Approves Amazon-Vistra Nuclear Deal Amid New Grid Rules",
+      "url": "https://sectorpod.com/episode/2026-12-22-energy-grid-texas-approves-amazon-vistra-nuclear",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-22-energy-grid-texas-approves-amazon-vistra-nuclear.mp3"
+    },
+    {
+      "slug": "2026-12-22-crypto-bitcoin-holds-near-45-000",
+      "date": "2026-12-22",
+      "sector": null,
+      "title": "Bitcoin Holds Near $45,000 as Payward and VanEck Advance Tokenization Plans",
+      "url": "https://sectorpod.com/episode/2026-12-22-crypto-bitcoin-holds-near-45-000",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-22-crypto-bitcoin-holds-near-45-000.mp3"
+    },
+    {
+      "slug": "2026-12-22-ai-cloud-meta-outlines-muse-ai-agent",
+      "date": "2026-12-22",
+      "sector": null,
+      "title": "Meta Outlines Muse AI Agent Vision as LataMed AI Corp Files 8-K",
+      "url": "https://sectorpod.com/episode/2026-12-22-ai-cloud-meta-outlines-muse-ai-agent",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-22-ai-cloud-meta-outlines-muse-ai-agent.mp3"
+    },
+    {
+      "slug": "2026-12-22-semiconductors-chip-stocks-fall-after-house",
+      "date": "2026-12-22",
+      "sector": null,
+      "title": "Chip Stocks Fall After House Passes Tighter AI Export Control Bill",
+      "url": "https://sectorpod.com/episode/2026-12-22-semiconductors-chip-stocks-fall-after-house",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-22-semiconductors-chip-stocks-fall-after-house.mp3"
+    },
+    {
+      "slug": "2026-12-22-biotech-obesity-drug-rivals-pressure-lilly",
+      "date": "2026-12-22",
+      "sector": null,
+      "title": "Obesity Drug Rivals Pressure Lilly While Federal Rules Loom Over Biotech Deals",
+      "url": "https://sectorpod.com/episode/2026-12-22-biotech-obesity-drug-rivals-pressure-lilly",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-22-biotech-obesity-drug-rivals-pressure-lilly.mp3"
+    },
+    {
+      "slug": "2026-12-22-macro-rates-fed-holds-bank-capital-rules",
+      "date": "2026-12-22",
+      "sector": null,
+      "title": "Fed Holds Bank Capital Rules Steady as Williams Warns on AI-Driven Inflation",
+      "url": "https://sectorpod.com/episode/2026-12-22-macro-rates-fed-holds-bank-capital-rules",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-22-macro-rates-fed-holds-bank-capital-rules.mp3"
+    },
+    {
+      "slug": "cowos-capacity-rack-yield-blackwell-rubin",
+      "date": "2026-03-18",
+      "sector": null,
+      "title": "CoWoS Capacity, Rack Yield, and the Real Bottleneck Behind the Blackwell-to-Rubin Ramp",
+      "url": "https://sectorpod.com/episode/cowos-capacity-rack-yield-blackwell-rubin",
+      "audio_url": "https://sectorpod.com/episodes/cowos-capacity-rack-yield-blackwell-rubin.mp3"
+    },
+    {
+      "slug": "hyperscaler-ai-capex-cloud-backlog",
+      "date": "2026-03-16",
+      "sector": null,
+      "title": "Hyperscaler AI Capex Crosses $320B as Cloud Backlog Becomes the New Margin Compass",
+      "url": "https://sectorpod.com/episode/hyperscaler-ai-capex-cloud-backlog",
+      "audio_url": "https://sectorpod.com/episodes/hyperscaler-ai-capex-cloud-backlog.mp3"
+    },
+    {
+      "slug": "treasury-term-premium-fed-rate-path",
+      "date": "2026-03-13",
+      "sector": null,
+      "title": "Why Treasury Term Premium Matters More Than the Next 25-Basis-Point Fed Cut",
+      "url": "https://sectorpod.com/episode/treasury-term-premium-fed-rate-path",
+      "audio_url": "https://sectorpod.com/episodes/treasury-term-premium-fed-rate-path.mp3"
+    },
+    {
+      "slug": "nuclear-baseload-ppas-ai-data-centers",
+      "date": "2026-03-11",
+      "sector": null,
+      "title": "Nuclear Baseload PPAs Turn Merchant Power Generators Into AI Infrastructure Proxies",
+      "url": "https://sectorpod.com/episode/nuclear-baseload-ppas-ai-data-centers",
+      "audio_url": "https://sectorpod.com/episodes/nuclear-baseload-ppas-ai-data-centers.mp3"
+    },
+    {
+      "slug": "munitions-replenishment-nato-rearmament",
+      "date": "2026-03-09",
+      "sector": null,
+      "title": "Munitions Replenishment and European Rearmament Lock In Multi-Year Defense Backlogs",
+      "url": "https://sectorpod.com/episode/munitions-replenishment-nato-rearmament",
+      "audio_url": "https://sectorpod.com/episodes/munitions-replenishment-nato-rearmament.mp3"
+    },
+    {
+      "slug": "cybersecurity-platform-consolidation-identity",
+      "date": "2026-03-06",
+      "sector": null,
+      "title": "Platform Consolidation Wins Security Budgets as Identity Defense Replaces Point Tools",
+      "url": "https://sectorpod.com/episode/cybersecurity-platform-consolidation-identity",
+      "audio_url": "https://sectorpod.com/episodes/cybersecurity-platform-consolidation-identity.mp3"
+    },
+    {
+      "slug": "spot-bitcoin-etf-flows-corporate-treasuries",
+      "date": "2026-03-04",
+      "sector": null,
+      "title": "Spot Bitcoin ETF Flows and Convertible-Funded Treasuries Reshape BTC Float Dynamics",
+      "url": "https://sectorpod.com/episode/spot-bitcoin-etf-flows-corporate-treasuries",
+      "audio_url": "https://sectorpod.com/episodes/spot-bitcoin-etf-flows-corporate-treasuries.mp3"
+    },
+    {
+      "slug": "oral-glp1-capacity-fill-finish-economics",
+      "date": "2026-03-02",
+      "sector": null,
+      "title": "Oral GLP-1s Shift the Obesity Battle From Injection Efficacy to Fill-Finish Economics",
+      "url": "https://sectorpod.com/episode/oral-glp1-capacity-fill-finish-economics",
+      "audio_url": "https://sectorpod.com/episodes/oral-glp1-capacity-fill-finish-economics.mp3"
+    },
+    {
+      "slug": "high-na-euv-economics-metrology-yield",
+      "date": "2026-02-27",
+      "sector": null,
+      "title": "High-NA EUV Economics Force Foundries to Lean Harder on Metrology and Yield Control",
+      "url": "https://sectorpod.com/episode/high-na-euv-economics-metrology-yield",
+      "audio_url": "https://sectorpod.com/episodes/high-na-euv-economics-metrology-yield.mp3"
+    },
+    {
+      "slug": "frontier-training-clusters-sovereign-cloud",
+      "date": "2026-02-25",
+      "sector": null,
+      "title": "Frontier Training Clusters Turn Sovereign Deals and Custom Racks Into Cloud Moat",
+      "url": "https://sectorpod.com/episode/frontier-training-clusters-sovereign-cloud",
+      "audio_url": "https://sectorpod.com/episodes/frontier-training-clusters-sovereign-cloud.mp3"
+    },
+    {
+      "slug": "agentic-workflows-reprice-seat-based-saas",
+      "date": "2026-02-23",
+      "sector": null,
+      "title": "Agentic Workflows Force Enterprise Software Vendors to Reprice Seat-Based Models",
+      "url": "https://sectorpod.com/episode/agentic-workflows-reprice-seat-based-saas",
+      "audio_url": "https://sectorpod.com/episodes/agentic-workflows-reprice-seat-based-saas.mp3"
+    },
+    {
+      "slug": "gas-turbines-transformer-lead-times-grid",
+      "date": "2026-02-20",
+      "sector": null,
+      "title": "Heavy-Duty Gas Turbines and Transformer Lead Times Define the Grid Buildout Through 2029",
+      "url": "https://sectorpod.com/episode/gas-turbines-transformer-lead-times-grid",
+      "audio_url": "https://sectorpod.com/episodes/gas-turbines-transformer-lead-times-grid.mp3"
+    },
+    {
+      "slug": "autonomous-drones-maven-ai-medium-launch",
+      "date": "2026-02-18",
+      "sector": null,
+      "title": "Autonomous Drones, Battlefield AI, and Medium-Lift Launch Compress Defense Cycle Times",
+      "url": "https://sectorpod.com/episode/autonomous-drones-maven-ai-medium-launch",
+      "audio_url": "https://sectorpod.com/episodes/autonomous-drones-maven-ai-medium-launch.mp3"
+    },
+    {
+      "slug": "custom-asics-hbm4-stack-ai-silicon",
+      "date": "2026-02-16",
+      "sector": null,
+      "title": "Custom ASICs and HBM4 Stack Height Broaden the AI Silicon Trade Beyond Merchant GPUs",
+      "url": "https://sectorpod.com/episode/custom-asics-hbm4-stack-ai-silicon",
+      "audio_url": "https://sectorpod.com/episodes/custom-asics-hbm4-stack-ai-silicon.mp3"
+    },
+    {
+      "slug": "ultra-ethernet-infiniband-800g-fabrics",
+      "date": "2026-02-13",
+      "sector": null,
+      "title": "Ultra Ethernet Challenges InfiniBand as 800G Back-End Fabrics Scale Past 100,000 GPUs",
+      "url": "https://sectorpod.com/episode/ultra-ethernet-infiniband-800g-fabrics",
+      "audio_url": "https://sectorpod.com/episodes/ultra-ethernet-infiniband-800g-fabrics.mp3"
+    },
+    {
+      "slug": "stablecoin-yield-perpetuals-miner-power",
+      "date": "2026-02-11",
+      "sector": null,
+      "title": "Stablecoin Yield, Perpetuals Volume, and Miner Power Pivots Rewire Crypto Equities",
+      "url": "https://sectorpod.com/episode/stablecoin-yield-perpetuals-miner-power",
+      "audio_url": "https://sectorpod.com/episodes/stablecoin-yield-perpetuals-miner-power.mp3"
+    },
+    {
+      "slug": "tight-credit-spreads-advisory-bank-earnings",
+      "date": "2026-02-09",
+      "sector": null,
+      "title": "Tight Credit Spreads, Advisory Pipelines, and Steepening Curves Drive Bank Earnings Power",
+      "url": "https://sectorpod.com/episode/tight-credit-spreads-advisory-bank-earnings",
+      "audio_url": "https://sectorpod.com/episodes/tight-credit-spreads-advisory-bank-earnings.mp3"
+    },
+    {
+      "slug": "non-opioid-pain-post-covid-biotech-capital",
+      "date": "2026-02-06",
+      "sector": null,
+      "title": "Non-Opioid Pain Launches and Post-COVID Pipeline Discipline Test Biotech Capital Allocation",
+      "url": "https://sectorpod.com/episode/non-opioid-pain-post-covid-biotech-capital",
+      "audio_url": "https://sectorpod.com/episodes/non-opioid-pain-post-covid-biotech-capital.mp3"
+    },
+    {
+      "slug": "ocgn-gene-therapy-geographic-atrophy",
+      "date": "2026-01-15",
+      "sector": null,
+      "title": "Ocugen Gene Therapy Shows 46% Reduction in Geographic Atrophy Vision Loss",
+      "url": "https://sectorpod.com/episode/ocgn-gene-therapy-geographic-atrophy",
+      "audio_url": "https://sectorpod.com/episodes/ocgn-gene-therapy-geographic-atrophy.mp3"
+    },
+    {
+      "slug": "vxrt-oral-vaccine-maternal-antibodies",
+      "date": "2026-01-15",
+      "sector": null,
+      "title": "Vaxart's Oral Vaccine Platform Demonstrates Maternal Antibody Transfer",
+      "url": "https://sectorpod.com/episode/vxrt-oral-vaccine-maternal-antibodies",
+      "audio_url": "https://sectorpod.com/episodes/vxrt-oral-vaccine-maternal-antibodies.mp3"
+    },
+    {
+      "slug": "sann-agamree-duchenne-swiss-approval",
+      "date": "2026-01-14",
+      "sector": null,
+      "title": "Santhera Wins Seventh Global Approval for AGAMREE in Duchenne MD",
+      "url": "https://sectorpod.com/episode/sann-agamree-duchenne-swiss-approval",
+      "audio_url": "https://sectorpod.com/episodes/sann-agamree-duchenne-swiss-approval.mp3"
+    },
+    {
+      "slug": "bmra-infoods-ibs-medicare-coverage",
+      "date": "2026-01-14",
+      "sector": null,
+      "title": "Biomerica Secures $300 National Medicare Payment Rate for inFoods IBS Test",
+      "url": "https://sectorpod.com/episode/bmra-infoods-ibs-medicare-coverage",
+      "audio_url": "https://sectorpod.com/episodes/bmra-infoods-ibs-medicare-coverage.mp3"
+    },
+    {
+      "slug": "mynz-pancreatic-cancer-blood-biomarkers",
+      "date": "2026-01-14",
+      "sector": null,
+      "title": "Mainz Biomed Advances AI-Assisted Pancreatic Cancer Blood Screening Toward AACR",
+      "url": "https://sectorpod.com/episode/mynz-pancreatic-cancer-blood-biomarkers",
+      "audio_url": "https://sectorpod.com/episodes/mynz-pancreatic-cancer-blood-biomarkers.mp3"
+    },
+    {
+      "slug": "cccc-cemsidomide-phase-2-cash-runway",
+      "date": "2026-01-14",
+      "sector": null,
+      "title": "C4 Therapeutics Maps Cemsidomide Phase 2 Path with Cash Runway Through 2028",
+      "url": "https://sectorpod.com/episode/cccc-cemsidomide-phase-2-cash-runway",
+      "audio_url": "https://sectorpod.com/episodes/cccc-cemsidomide-phase-2-cash-runway.mp3"
+    },
+    {
+      "slug": "tgtx-briumvi-900m-revenue-guidance",
+      "date": "2026-01-13",
+      "sector": null,
+      "title": "TG Therapeutics Targets $875M\u2013$900M BRIUMVI Revenue After $594M Breakout Year",
+      "url": "https://sectorpod.com/episode/tgtx-briumvi-900m-revenue-guidance",
+      "audio_url": "https://sectorpod.com/episodes/tgtx-briumvi-900m-revenue-guidance.mp3"
+    },
+    {
+      "slug": "nano-nbtxr3-radioenhancer-oncology",
+      "date": "2026-01-13",
+      "sector": null,
+      "title": "Nanobiotix Scales Nanoparticle Radioenhancer Platform Across Solid Tumors",
+      "url": "https://sectorpod.com/episode/nano-nbtxr3-radioenhancer-oncology",
+      "audio_url": "https://sectorpod.com/episodes/nano-nbtxr3-radioenhancer-oncology.mp3"
+    },
+    {
+      "slug": "notv-truvivo-human-liver-toxicology",
+      "date": "2026-01-13",
+      "sector": null,
+      "title": "Inotiv Expands Human-Relevant TruVivo Liver Models to Narrow Preclinical Attrition",
+      "url": "https://sectorpod.com/episode/notv-truvivo-human-liver-toxicology",
+      "audio_url": "https://sectorpod.com/episodes/notv-truvivo-human-liver-toxicology.mp3"
+    },
+    {
+      "slug": "evax-ai-immunology-autoimmune-expansion",
+      "date": "2026-01-13",
+      "sector": null,
+      "title": "Evaxion Extends AI-Immunology Platform from Oncology into Autoimmune Targets",
+      "url": "https://sectorpod.com/episode/evax-ai-immunology-autoimmune-expansion",
+      "audio_url": "https://sectorpod.com/episodes/evax-ai-immunology-autoimmune-expansion.mp3"
+    }
+  ]
+}

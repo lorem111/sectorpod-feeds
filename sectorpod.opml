@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>SectorPod — Daily 2-Minute Investor Audio Briefs</title>
+  </head>
+  <body>
+    <outline text="SectorPod — Daily 2-Minute Investor Audio Briefs" title="SectorPod" type="rss" xmlUrl="https://sectorpod.com/rss.xml" htmlUrl="https://sectorpod.com" />
+  </body>
+</opml>
