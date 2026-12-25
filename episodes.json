@@ -1,6 +1,199 @@
 {
   "feed": "https://sectorpod.com/rss.xml",
+  "episode_count": 60,
   "episodes": [
+    {
+      "slug": "2026-12-25-enterprise-saas-india-moves-on-youth-ai",
+      "date": "2026-12-25",
+      "sector": null,
+      "title": "India Moves on Youth AI, Hiring Stresses Error Checks, UAE Drops Stake",
+      "url": "https://sectorpod.com/episode/2026-12-25-enterprise-saas-india-moves-on-youth-ai",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-25-enterprise-saas-india-moves-on-youth-ai.mp3"
+    },
+    {
+      "slug": "2026-12-25-defense-space-dod-sets-new-cyber-strategy",
+      "date": "2026-12-25",
+      "sector": null,
+      "title": "DoD Sets New Cyber Strategy as SpaceX Slows Service and FCAS Ends",
+      "url": "https://sectorpod.com/episode/2026-12-25-defense-space-dod-sets-new-cyber-strategy",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-25-defense-space-dod-sets-new-cyber-strategy.mp3"
+    },
+    {
+      "slug": "2026-12-25-energy-grid-vistra-advances-amazon-nuclear-deals",
+      "date": "2026-12-25",
+      "sector": null,
+      "title": "Vistra Advances Amazon Nuclear Deals Amid 16-GW PJM Shortfall",
+      "url": "https://sectorpod.com/episode/2026-12-25-energy-grid-vistra-advances-amazon-nuclear-deals",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-25-energy-grid-vistra-advances-amazon-nuclear-deals.mp3"
+    },
+    {
+      "slug": "2026-12-25-crypto-bitcoin-tops-50-000-china",
+      "date": "2026-12-25",
+      "sector": null,
+      "title": "Bitcoin Tops $50,000, China Targets Mining Hardware, SOL Strategies Trims Holdings",
+      "url": "https://sectorpod.com/episode/2026-12-25-crypto-bitcoin-tops-50-000-china",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-25-crypto-bitcoin-tops-50-000-china.mp3"
+    },
+    {
+      "slug": "2026-12-25-ai-cloud-ai-driven-cybersecurity-bets-lead",
+      "date": "2026-12-25",
+      "sector": null,
+      "title": "AI-Driven Cybersecurity Bets Lead as Meta Faces Glasses Setback and Things Adds Assistants",
+      "url": "https://sectorpod.com/episode/2026-12-25-ai-cloud-ai-driven-cybersecurity-bets-lead",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-25-ai-cloud-ai-driven-cybersecurity-bets-lead.mp3"
+    },
+    {
+      "slug": "2026-12-25-semiconductors-u-s-china-trade-truce",
+      "date": "2026-12-25",
+      "sector": null,
+      "title": "U.S.-China Trade Truce Extends as Trump Weighs AI Chip Export Bill",
+      "url": "https://sectorpod.com/episode/2026-12-25-semiconductors-u-s-china-trade-truce",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-25-semiconductors-u-s-china-trade-truce.mp3"
+    },
+    {
+      "slug": "2026-12-25-biotech-gilead-wins-fda-approval-as",
+      "date": "2026-12-25",
+      "sector": null,
+      "title": "Gilead Wins FDA Approval as Moderna and Vertex Face Key Tests",
+      "url": "https://sectorpod.com/episode/2026-12-25-biotech-gilead-wins-fda-approval-as",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-25-biotech-gilead-wins-fda-approval-as.mp3"
+    },
+    {
+      "slug": "2026-12-25-macro-rates-core-inflation-reaches-three-year",
+      "date": "2026-12-25",
+      "sector": null,
+      "title": "Core Inflation Reaches Three-Year High Amid Record-Low China Bond Yields",
+      "url": "https://sectorpod.com/episode/2026-12-25-macro-rates-core-inflation-reaches-three-year",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-25-macro-rates-core-inflation-reaches-three-year.mp3"
+    },
+    {
+      "slug": "2026-12-24-enterprise-saas-tom-lee-defends-bitmine-pay",
+      "date": "2026-12-24",
+      "sector": null,
+      "title": "Tom Lee Defends Bitmine Pay as Commerce.com and Kairos File 8-Ks",
+      "url": "https://sectorpod.com/episode/2026-12-24-enterprise-saas-tom-lee-defends-bitmine-pay",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-24-enterprise-saas-tom-lee-defends-bitmine-pay.mp3"
+    },
+    {
+      "slug": "2026-12-24-defense-space-12b-arms-approvals-starshield-slowdown",
+      "date": "2026-12-24",
+      "sector": null,
+      "title": "$12B Arms Approvals, Starshield Slowdown, and FCAS Cancellation Lead Defense",
+      "url": "https://sectorpod.com/episode/2026-12-24-defense-space-12b-arms-approvals-starshield-slowdown",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-24-defense-space-12b-arms-approvals-starshield-slowdown.mp3"
+    },
+    {
+      "slug": "2026-12-24-energy-grid-texas-clears-amazon-vistra-deal",
+      "date": "2026-12-24",
+      "sector": null,
+      "title": "Texas Clears Amazon-Vistra Deal as Grid Equipment and Cost Risks Mount",
+      "url": "https://sectorpod.com/episode/2026-12-24-energy-grid-texas-clears-amazon-vistra-deal",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-24-energy-grid-texas-clears-amazon-vistra-deal.mp3"
+    },
+    {
+      "slug": "2026-12-24-crypto-bitcoin-faces-tight-triangle-rate",
+      "date": "2026-12-24",
+      "sector": null,
+      "title": "Bitcoin Faces Tight Triangle, Rate Hikes, and $10.6 Billion Options Expiry",
+      "url": "https://sectorpod.com/episode/2026-12-24-crypto-bitcoin-faces-tight-triangle-rate",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-24-crypto-bitcoin-faces-tight-triangle-rate.mp3"
+    },
+    {
+      "slug": "2026-12-24-ai-cloud-india-ai-rules-2027-cyber",
+      "date": "2026-12-24",
+      "sector": null,
+      "title": "India AI Rules, 2027 Cyber Warnings, and South Korea's AI Boom",
+      "url": "https://sectorpod.com/episode/2026-12-24-ai-cloud-india-ai-rules-2027-cyber",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-24-ai-cloud-india-ai-rules-2027-cyber.mp3"
+    },
+    {
+      "slug": "2026-12-24-semiconductors-trade-truce-extends-as-asml",
+      "date": "2026-12-24",
+      "sector": null,
+      "title": "Trade Truce Extends as ASML Fights Chip Bill and Altimeter Buys Nvidia",
+      "url": "https://sectorpod.com/episode/2026-12-24-semiconductors-trade-truce-extends-as-asml",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-24-semiconductors-trade-truce-extends-as-asml.mp3"
+    },
+    {
+      "slug": "2026-12-24-biotech-gilead-approval-moderna-vaccine-review",
+      "date": "2026-12-24",
+      "sector": null,
+      "title": "Gilead Approval, Moderna Vaccine Review, and Mixed Vertex Data Split Biotech",
+      "url": "https://sectorpod.com/episode/2026-12-24-biotech-gilead-approval-moderna-vaccine-review",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-24-biotech-gilead-approval-moderna-vaccine-review.mp3"
+    },
+    {
+      "slug": "2026-12-24-macro-rates-core-inflation-reaches-three-year",
+      "date": "2026-12-24",
+      "sector": null,
+      "title": "Core Inflation Reaches Three-Year High as China Yields Hit Record Lows",
+      "url": "https://sectorpod.com/episode/2026-12-24-macro-rates-core-inflation-reaches-three-year",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-24-macro-rates-core-inflation-reaches-three-year.mp3"
+    },
+    {
+      "slug": "2026-12-23-enterprise-saas-house-passes-ai-export-controls",
+      "date": "2026-12-23",
+      "sector": null,
+      "title": "House Passes AI Export Controls as Anthropic Research Eases Quantum Jitters",
+      "url": "https://sectorpod.com/episode/2026-12-23-enterprise-saas-house-passes-ai-export-controls",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-23-enterprise-saas-house-passes-ai-export-controls.mp3"
+    },
+    {
+      "slug": "2026-12-23-defense-space-potential-12b-saudi-satellite-sale",
+      "date": "2026-12-23",
+      "sector": null,
+      "title": "Potential $12B Saudi Satellite Sale Cleared as European Space Hardware Advances",
+      "url": "https://sectorpod.com/episode/2026-12-23-defense-space-potential-12b-saudi-satellite-sale",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-23-defense-space-potential-12b-saudi-satellite-sale.mp3"
+    },
+    {
+      "slug": "2026-12-23-energy-grid-texas-clears-amazon-vistra-nuclear",
+      "date": "2026-12-23",
+      "sector": null,
+      "title": "Texas Clears Amazon-Vistra Nuclear Deal as Grid Costs and Shortfalls Loom",
+      "url": "https://sectorpod.com/episode/2026-12-23-energy-grid-texas-clears-amazon-vistra-nuclear",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-23-energy-grid-texas-clears-amazon-vistra-nuclear.mp3"
+    },
+    {
+      "slug": "2026-12-23-crypto-bitcoin-rallies-to-48-000",
+      "date": "2026-12-23",
+      "sector": null,
+      "title": "Bitcoin Rallies to $48,000, Yet Options Traders Hedge Down to $35,000",
+      "url": "https://sectorpod.com/episode/2026-12-23-crypto-bitcoin-rallies-to-48-000",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-23-crypto-bitcoin-rallies-to-48-000.mp3"
+    },
+    {
+      "slug": "2026-12-23-ai-cloud-experts-warn-openai-wedding-report",
+      "date": "2026-12-23",
+      "sector": null,
+      "title": "Experts Warn OpenAI Wedding Report Highlights Risks of Humanizing AI",
+      "url": "https://sectorpod.com/episode/2026-12-23-ai-cloud-experts-warn-openai-wedding-report",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-23-ai-cloud-experts-warn-openai-wedding-report.mp3"
+    },
+    {
+      "slug": "2026-12-23-semiconductors-trump-warns-on-china-chip",
+      "date": "2026-12-23",
+      "sector": null,
+      "title": "Trump Warns on China Chip Curbs as Nvidia Spends $70 Billion",
+      "url": "https://sectorpod.com/episode/2026-12-23-semiconductors-trump-warns-on-china-chip",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-23-semiconductors-trump-warns-on-china-chip.mp3"
+    },
+    {
+      "slug": "2026-12-23-biotech-vertex-data-splits-analysts-as",
+      "date": "2026-12-23",
+      "sector": null,
+      "title": "Vertex Data Splits Analysts as AbbVie Challenges Lilly and Senate Passes Reforms",
+      "url": "https://sectorpod.com/episode/2026-12-23-biotech-vertex-data-splits-analysts-as",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-23-biotech-vertex-data-splits-analysts-as.mp3"
+    },
+    {
+      "slug": "2026-12-23-macro-rates-williams-flags-ai-driven-inflation",
+      "date": "2026-12-23",
+      "sector": null,
+      "title": "Williams Flags AI-Driven Inflation, Fed Holds Bank Capital Rule, China Yields Hit Lows",
+      "url": "https://sectorpod.com/episode/2026-12-23-macro-rates-williams-flags-ai-driven-inflation",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-23-macro-rates-williams-flags-ai-driven-inflation.mp3"
+    },
     {
       "slug": "2026-12-22-enterprise-saas-quiet-enterprise-saas-tape-as",
       "date": "2026-12-22",
