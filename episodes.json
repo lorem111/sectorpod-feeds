@@ -1,7 +1,71 @@
 {
   "feed": "https://sectorpod.com/rss.xml",
-  "episode_count": 60,
+  "episode_count": 68,
   "episodes": [
+    {
+      "slug": "2026-12-28-enterprise-saas-sec-filings-show-two-material",
+      "date": "2026-12-28",
+      "sector": null,
+      "title": "SEC Filings Show Two Material Agreements and Five Trust Notices, No SaaS",
+      "url": "https://sectorpod.com/episode/2026-12-28-enterprise-saas-sec-filings-show-two-material",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-28-enterprise-saas-sec-filings-show-two-material.mp3"
+    },
+    {
+      "slug": "2026-12-28-defense-space-spacex-ukraine-satellite-slowdown-dod",
+      "date": "2026-12-28",
+      "sector": null,
+      "title": "SpaceX Ukraine Satellite Slowdown, DoD Cyber Shift, and FCAS Cancellation",
+      "url": "https://sectorpod.com/episode/2026-12-28-defense-space-spacex-ukraine-satellite-slowdown-dod",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-28-defense-space-spacex-ukraine-satellite-slowdown-dod.mp3"
+    },
+    {
+      "slug": "2026-12-28-energy-grid-vistra-and-amazon-eye-nuclear",
+      "date": "2026-12-28",
+      "sector": null,
+      "title": "Vistra and Amazon Eye Nuclear SMRs as PJM Faces 16-GW Shortfall",
+      "url": "https://sectorpod.com/episode/2026-12-28-energy-grid-vistra-and-amazon-eye-nuclear",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-28-energy-grid-vistra-and-amazon-eye-nuclear.mp3"
+    },
+    {
+      "slug": "2026-12-28-crypto-bitcoin-slips-under-48-500",
+      "date": "2026-12-28",
+      "sector": null,
+      "title": "Bitcoin Slips Under $48,500 as Mt. Gox Moves $1.66 Billion and Difficulty Drops",
+      "url": "https://sectorpod.com/episode/2026-12-28-crypto-bitcoin-slips-under-48-500",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-28-crypto-bitcoin-slips-under-48-500.mp3"
+    },
+    {
+      "slug": "2026-12-28-ai-cloud-quiet-ai-and-cloud-filing",
+      "date": "2026-12-28",
+      "sector": null,
+      "title": "Quiet AI and Cloud Filing Slate as Three Issuers Submit Form 8-Ks",
+      "url": "https://sectorpod.com/episode/2026-12-28-ai-cloud-quiet-ai-and-cloud-filing",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-28-ai-cloud-quiet-ai-and-cloud-filing.mp3"
+    },
+    {
+      "slug": "2026-12-28-semiconductors-singapore-charges-megaspeed-over-nvidia",
+      "date": "2026-12-28",
+      "sector": null,
+      "title": "Singapore Charges Megaspeed Over Nvidia Servers Amid Looming Chip Export Bill",
+      "url": "https://sectorpod.com/episode/2026-12-28-semiconductors-singapore-charges-megaspeed-over-nvidia",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-28-semiconductors-singapore-charges-megaspeed-over-nvidia.mp3"
+    },
+    {
+      "slug": "2026-12-28-biotech-fda-approves-gilead-therapy-reviews",
+      "date": "2026-12-28",
+      "sector": null,
+      "title": "FDA Approves Gilead Therapy, Reviews Moderna Vaccine as Vertex Data Splits Analysts",
+      "url": "https://sectorpod.com/episode/2026-12-28-biotech-fda-approves-gilead-therapy-reviews",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-28-biotech-fda-approves-gilead-therapy-reviews.mp3"
+    },
+    {
+      "slug": "2026-12-28-macro-rates-trump-calls-for-lower-rates",
+      "date": "2026-12-28",
+      "sector": null,
+      "title": "Trump Calls for Lower Rates as Core Inflation Hits Three-Year High",
+      "url": "https://sectorpod.com/episode/2026-12-28-macro-rates-trump-calls-for-lower-rates",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-28-macro-rates-trump-calls-for-lower-rates.mp3"
+    },
     {
       "slug": "2026-12-25-enterprise-saas-india-moves-on-youth-ai",
       "date": "2026-12-25",
