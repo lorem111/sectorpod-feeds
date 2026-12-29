@@ -1,7 +1,71 @@
 {
   "feed": "https://sectorpod.com/rss.xml",
-  "episode_count": 68,
+  "episode_count": 76,
   "episodes": [
+    {
+      "slug": "2026-12-29-enterprise-saas-no-tracked-enterprise-saas-filings",
+      "date": "2026-12-29",
+      "sector": null,
+      "title": "No Tracked Enterprise SaaS Filings in December 29 SEC EDGAR Feed",
+      "url": "https://sectorpod.com/episode/2026-12-29-enterprise-saas-no-tracked-enterprise-saas-filings",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-29-enterprise-saas-no-tracked-enterprise-saas-filings.mp3"
+    },
+    {
+      "slug": "2026-12-29-defense-space-us-f-35-strike-on",
+      "date": "2026-12-29",
+      "sector": null,
+      "title": "US F-35 Strike on Cuba Meets 2027 Gulf Arms and Oversight Questions",
+      "url": "https://sectorpod.com/episode/2026-12-29-defense-space-us-f-35-strike-on",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-29-defense-space-us-f-35-strike-on.mp3"
+    },
+    {
+      "slug": "2026-12-29-energy-grid-pjm-faces-16-gw-shortfall",
+      "date": "2026-12-29",
+      "sector": null,
+      "title": "PJM Faces 16-GW Shortfall While Vistra, Amazon, and PPL Move on Power",
+      "url": "https://sectorpod.com/episode/2026-12-29-energy-grid-pjm-faces-16-gw-shortfall",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-29-energy-grid-pjm-faces-16-gw-shortfall.mp3"
+    },
+    {
+      "slug": "2026-12-29-crypto-sec-proposes-brokerage-rules-as",
+      "date": "2026-12-29",
+      "sector": null,
+      "title": "SEC Proposes Brokerage Rules as USDT Hits Streak and Mt. Gox Moves Bitcoin",
+      "url": "https://sectorpod.com/episode/2026-12-29-crypto-sec-proposes-brokerage-rules-as",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-29-crypto-sec-proposes-brokerage-rules-as.mp3"
+    },
+    {
+      "slug": "2026-12-29-ai-cloud-dubai-crypto-recovers-after-iran",
+      "date": "2026-12-29",
+      "sector": null,
+      "title": "Dubai Crypto Recovers After Iran War as Oil and Sanctions Loom",
+      "url": "https://sectorpod.com/episode/2026-12-29-ai-cloud-dubai-crypto-recovers-after-iran",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-29-ai-cloud-dubai-crypto-recovers-after-iran.mp3"
+    },
+    {
+      "slug": "2026-12-29-semiconductors-u-s-chip-curbs-test",
+      "date": "2026-12-29",
+      "sector": null,
+      "title": "U.S. Chip Curbs Test Trade Truce as AI Memory Research Advances",
+      "url": "https://sectorpod.com/episode/2026-12-29-semiconductors-u-s-chip-curbs-test",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-29-semiconductors-u-s-chip-curbs-test.mp3"
+    },
+    {
+      "slug": "2026-12-29-biotech-fda-actions-on-gilead-and",
+      "date": "2026-12-29",
+      "sector": null,
+      "title": "FDA Actions on Gilead and Moderna Pair With Mixed Vertex, Cullinan Updates",
+      "url": "https://sectorpod.com/episode/2026-12-29-biotech-fda-actions-on-gilead-and",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-29-biotech-fda-actions-on-gilead-and.mp3"
+    },
+    {
+      "slug": "2026-12-29-macro-rates-trump-attacks-fed-over-rates",
+      "date": "2026-12-29",
+      "sector": null,
+      "title": "Trump Attacks Fed Over Rates as Core Inflation Hits Three-Year High",
+      "url": "https://sectorpod.com/episode/2026-12-29-macro-rates-trump-attacks-fed-over-rates",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-29-macro-rates-trump-attacks-fed-over-rates.mp3"
+    },
     {
       "slug": "2026-12-28-enterprise-saas-sec-filings-show-two-material",
       "date": "2026-12-28",
