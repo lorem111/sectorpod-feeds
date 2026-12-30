@@ -1,7 +1,71 @@
 {
   "feed": "https://sectorpod.com/rss.xml",
-  "episode_count": 76,
+  "episode_count": 84,
   "episodes": [
+    {
+      "slug": "2026-12-30-enterprise-saas-bitcoin-2027-forecasts-span-25",
+      "date": "2026-12-30",
+      "sector": null,
+      "title": "Bitcoin 2027 Forecasts Span $25,000 to $150,000 Amid Late-December 8-K Filings",
+      "url": "https://sectorpod.com/episode/2026-12-30-enterprise-saas-bitcoin-2027-forecasts-span-25",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-30-enterprise-saas-bitcoin-2027-forecasts-span-25.mp3"
+    },
+    {
+      "slug": "2026-12-30-defense-space-us-uses-f-35s-in",
+      "date": "2026-12-30",
+      "sector": null,
+      "title": "US Uses F-35s in Cuba Strike as Gulf Defense Deals Face 2027 Test",
+      "url": "https://sectorpod.com/episode/2026-12-30-defense-space-us-uses-f-35s-in",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-30-defense-space-us-uses-f-35s-in.mp3"
+    },
+    {
+      "slug": "2026-12-30-energy-grid-pjm-faces-16-gw-shortfall",
+      "date": "2026-12-30",
+      "sector": null,
+      "title": "PJM Faces 16-GW Shortfall as Vistra and Amazon Eye Nuclear SMR",
+      "url": "https://sectorpod.com/episode/2026-12-30-energy-grid-pjm-faces-16-gw-shortfall",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-30-energy-grid-pjm-faces-16-gw-shortfall.mp3"
+    },
+    {
+      "slug": "2026-12-30-crypto-court-blocks-coinbase-single-stock",
+      "date": "2026-12-30",
+      "sector": null,
+      "title": "Court Blocks Coinbase Single-Stock Bets, Korea Halts Naver Deal, 21Shares Cuts ETFs",
+      "url": "https://sectorpod.com/episode/2026-12-30-crypto-court-blocks-coinbase-single-stock",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-30-crypto-court-blocks-coinbase-single-stock.mp3"
+    },
+    {
+      "slug": "2026-12-30-ai-cloud-meta-ai-messaging-gap-anthropic",
+      "date": "2026-12-30",
+      "sector": null,
+      "title": "Meta AI Messaging Gap, Anthropic Privacy Backlash, and Asian Bank Cyberattacks",
+      "url": "https://sectorpod.com/episode/2026-12-30-ai-cloud-meta-ai-messaging-gap-anthropic",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-30-ai-cloud-meta-ai-messaging-gap-anthropic.mp3"
+    },
+    {
+      "slug": "2026-12-30-semiconductors-report-oracle-eyes-up-to",
+      "date": "2026-12-30",
+      "sector": null,
+      "title": "Report: Oracle Eyes Up to $15.7B From Broadcom for OpenAI Chips",
+      "url": "https://sectorpod.com/episode/2026-12-30-semiconductors-report-oracle-eyes-up-to",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-30-semiconductors-report-oracle-eyes-up-to.mp3"
+    },
+    {
+      "slug": "2026-12-30-biotech-fda-marks-rare-disease-approvals",
+      "date": "2026-12-30",
+      "sector": null,
+      "title": "FDA Marks Rare Disease Approvals, Reviews Moderna Vaccine as Vertex Splits Analysts",
+      "url": "https://sectorpod.com/episode/2026-12-30-biotech-fda-marks-rare-disease-approvals",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-30-biotech-fda-marks-rare-disease-approvals.mp3"
+    },
+    {
+      "slug": "2026-12-30-macro-rates-trump-attacks-fed-over-rates",
+      "date": "2026-12-30",
+      "sector": null,
+      "title": "Trump Attacks Fed Over Rates as Core Inflation Hits Three-Year High",
+      "url": "https://sectorpod.com/episode/2026-12-30-macro-rates-trump-attacks-fed-over-rates",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-30-macro-rates-trump-attacks-fed-over-rates.mp3"
+    },
     {
       "slug": "2026-12-29-enterprise-saas-no-tracked-enterprise-saas-filings",
       "date": "2026-12-29",
