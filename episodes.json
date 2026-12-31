@@ -1,7 +1,71 @@
 {
   "feed": "https://sectorpod.com/rss.xml",
-  "episode_count": 84,
+  "episode_count": 92,
   "episodes": [
+    {
+      "slug": "2026-12-31-enterprise-saas-three-december-31-form-8",
+      "date": "2026-12-31",
+      "sector": null,
+      "title": "Three December 31 Form 8-K Filings Lead While Enterprise SaaS Stays Quiet",
+      "url": "https://sectorpod.com/episode/2026-12-31-enterprise-saas-three-december-31-form-8",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-31-enterprise-saas-three-december-31-form-8.mp3"
+    },
+    {
+      "slug": "2026-12-31-defense-space-us-space-strategy-turkey-s",
+      "date": "2026-12-31",
+      "sector": null,
+      "title": "US Space Strategy, Turkey's S-400 Exit, and China's Rising Arms Exports",
+      "url": "https://sectorpod.com/episode/2026-12-31-defense-space-us-space-strategy-turkey-s",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-31-defense-space-us-space-strategy-turkey-s.mp3"
+    },
+    {
+      "slug": "2026-12-31-energy-grid-oil-jumps-6-on-iran",
+      "date": "2026-12-31",
+      "sector": null,
+      "title": "Oil Jumps 6% on Iran Risks, Record Gas Exports, Draft Grid Rules",
+      "url": "https://sectorpod.com/episode/2026-12-31-energy-grid-oil-jumps-6-on-iran",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-31-energy-grid-oil-jumps-6-on-iran.mp3"
+    },
+    {
+      "slug": "2026-12-31-crypto-coinbase-discloses-87-5m-hack",
+      "date": "2026-12-31",
+      "sector": null,
+      "title": "Coinbase Discloses $87.5M Hack While NSA and Bitcoin Target Quantum Risks",
+      "url": "https://sectorpod.com/episode/2026-12-31-crypto-coinbase-discloses-87-5m-hack",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-31-crypto-coinbase-discloses-87-5m-hack.mp3"
+    },
+    {
+      "slug": "2026-12-31-ai-cloud-record-9-1-billion-crypto",
+      "date": "2026-12-31",
+      "sector": null,
+      "title": "Record $9.1 Billion Crypto Hack Losses Lead Year-End Tech and Filing News",
+      "url": "https://sectorpod.com/episode/2026-12-31-ai-cloud-record-9-1-billion-crypto",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-31-ai-cloud-record-9-1-billion-crypto.mp3"
+    },
+    {
+      "slug": "2026-12-31-semiconductors-oracle-openai-chip-report-nvidia",
+      "date": "2026-12-31",
+      "sector": null,
+      "title": "Oracle OpenAI Chip Report, Nvidia Rivals, and U.S. Export Controls",
+      "url": "https://sectorpod.com/episode/2026-12-31-semiconductors-oracle-openai-chip-report-nvidia",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-31-semiconductors-oracle-openai-chip-report-nvidia.mp3"
+    },
+    {
+      "slug": "2026-12-31-biotech-pharma-faces-2027-test-as",
+      "date": "2026-12-31",
+      "sector": null,
+      "title": "Pharma Faces 2027 Test as FDA Reviews Vaccine and Vertex Splits Analysts",
+      "url": "https://sectorpod.com/episode/2026-12-31-biotech-pharma-faces-2027-test-as",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-31-biotech-pharma-faces-2027-test-as.mp3"
+    },
+    {
+      "slug": "2026-12-31-macro-rates-fed-minutes-signal-more-rate",
+      "date": "2026-12-31",
+      "sector": null,
+      "title": "Fed Minutes Signal More Rate Hikes as China Factory Activity Contracts",
+      "url": "https://sectorpod.com/episode/2026-12-31-macro-rates-fed-minutes-signal-more-rate",
+      "audio_url": "https://sectorpod.com/episodes/2026-12-31-macro-rates-fed-minutes-signal-more-rate.mp3"
+    },
     {
       "slug": "2026-12-30-enterprise-saas-bitcoin-2027-forecasts-span-25",
       "date": "2026-12-30",
