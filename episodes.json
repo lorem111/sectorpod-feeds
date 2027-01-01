@@ -1,7 +1,71 @@
 {
   "feed": "https://sectorpod.com/rss.xml",
-  "episode_count": 92,
+  "episode_count": 100,
   "episodes": [
+    {
+      "slug": "2027-01-01-enterprise-saas-december-31-sec-filings-highlight",
+      "date": "2027-01-01",
+      "sector": null,
+      "title": "December 31 SEC Filings Highlight Delisting Notice and Two Material Agreements",
+      "url": "https://sectorpod.com/episode/2027-01-01-enterprise-saas-december-31-sec-filings-highlight",
+      "audio_url": "https://sectorpod.com/episodes/2027-01-01-enterprise-saas-december-31-sec-filings-highlight.mp3"
+    },
+    {
+      "slug": "2027-01-01-defense-space-turkey-s-400-exit-space",
+      "date": "2027-01-01",
+      "sector": null,
+      "title": "Turkey S-400 Exit, Space Strategy, and Defense Budget Control Shape 2027",
+      "url": "https://sectorpod.com/episode/2027-01-01-defense-space-turkey-s-400-exit-space",
+      "audio_url": "https://sectorpod.com/episodes/2027-01-01-defense-space-turkey-s-400-exit-space.mp3"
+    },
+    {
+      "slug": "2027-01-01-energy-grid-oil-logs-biggest-annual-gain",
+      "date": "2027-01-01",
+      "sector": null,
+      "title": "Oil Logs Biggest Annual Gain in Five Years as Iran Risks Hit Shipping",
+      "url": "https://sectorpod.com/episode/2027-01-01-energy-grid-oil-logs-biggest-annual-gain",
+      "audio_url": "https://sectorpod.com/episodes/2027-01-01-energy-grid-oil-logs-biggest-annual-gain.mp3"
+    },
+    {
+      "slug": "2027-01-01-crypto-bitcoin-hit-by-bond-meltdown",
+      "date": "2027-01-01",
+      "sector": null,
+      "title": "Bitcoin Hit by Bond Meltdown, Hawkish Fed Minutes, and Coinbase Hack",
+      "url": "https://sectorpod.com/episode/2027-01-01-crypto-bitcoin-hit-by-bond-meltdown",
+      "audio_url": "https://sectorpod.com/episodes/2027-01-01-crypto-bitcoin-hit-by-bond-meltdown.mp3"
+    },
+    {
+      "slug": "2027-01-01-ai-cloud-strongest-el-ni-o-since",
+      "date": "2027-01-01",
+      "sector": null,
+      "title": "Strongest El Ni\u00f1o Since 1950 Flags Shipping and Food Price Risks",
+      "url": "https://sectorpod.com/episode/2027-01-01-ai-cloud-strongest-el-ni-o-since",
+      "audio_url": "https://sectorpod.com/episodes/2027-01-01-ai-cloud-strongest-el-ni-o-since.mp3"
+    },
+    {
+      "slug": "2027-01-01-semiconductors-u-s-export-controls-rival",
+      "date": "2027-01-01",
+      "sector": null,
+      "title": "U.S. Export Controls, Rival Chips, and New York AI Law Hit Semiconductors",
+      "url": "https://sectorpod.com/episode/2027-01-01-semiconductors-u-s-export-controls-rival",
+      "audio_url": "https://sectorpod.com/episodes/2027-01-01-semiconductors-u-s-export-controls-rival.mp3"
+    },
+    {
+      "slug": "2027-01-01-biotech-biotech-enters-2027-with-medicaid",
+      "date": "2027-01-01",
+      "sector": null,
+      "title": "Biotech Enters 2027 With Medicaid Changes, GLP-1 Pressure, and Vaccine Review",
+      "url": "https://sectorpod.com/episode/2027-01-01-biotech-biotech-enters-2027-with-medicaid",
+      "audio_url": "https://sectorpod.com/episodes/2027-01-01-biotech-biotech-enters-2027-with-medicaid.mp3"
+    },
+    {
+      "slug": "2027-01-01-macro-rates-fed-minutes-signal-more-rate",
+      "date": "2027-01-01",
+      "sector": null,
+      "title": "Fed Minutes Signal More Rate Hikes as Traders Split on 2027",
+      "url": "https://sectorpod.com/episode/2027-01-01-macro-rates-fed-minutes-signal-more-rate",
+      "audio_url": "https://sectorpod.com/episodes/2027-01-01-macro-rates-fed-minutes-signal-more-rate.mp3"
+    },
     {
       "slug": "2026-12-31-enterprise-saas-three-december-31-form-8",
       "date": "2026-12-31",
